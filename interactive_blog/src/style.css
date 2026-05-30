@@ -1,0 +1,7 @@
+/* Clean reset styles to override Vite default scaffolds */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: hsl(240, 10%, 3%);
+  color: #e2e8f0;
+}

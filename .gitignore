@@ -1,0 +1,41 @@
+# Gradle caches and build directories
+.gradle/
+**/build/
+**/bin/
+**/out/
+
+# Kotlin / Kotlin Multiplatform caches
+.kotlin/
+.kotlin-multiplatform/
+
+# Android Studio / IntelliJ IDEA configs
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+
+# Local configuration files
+local.properties
+.DS_Store
+
+# Android output files
+*.apk
+*.ap_
+*.aab
+
+# Node.js (for the interactive blog)
+**/node_modules/
+**/dist/
+.npm
+.eslintcache
+
+# Workspace / agent logs and cache
+.gemini/
+.agents/
+.antigravitycli/
+scratch/
+**/task-*.log
+
+# Explicitly ensure clip.aar is not ignored
+!android_project/app/libs/clip.aar
